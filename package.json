@@ -1,0 +1,60 @@
+{
+  "name": "lark-channel-bridge-antigravity",
+  "version": "0.7.1-antigravity.1",
+  "description": "Bridge Feishu/Lark messenger with local Claude Code, Codex CLI, and Antigravity (agy) CLI",
+  "type": "module",
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wheatcore/lark-channel-bridge-antigravity.git"
+  },
+  "bugs": {
+    "url": "https://github.com/wheatcore/lark-channel-bridge-antigravity/issues"
+  },
+  "homepage": "https://github.com/wheatcore/lark-channel-bridge-antigravity#readme",
+  "bin": {
+    "lark-channel-bridge": "./bin/lark-channel-bridge.mjs"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "README.zh.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@clack/prompts": "^1.4.0",
+    "@larksuite/channel": "^0.6.0",
+    "commander": "^12.1.0",
+    "cross-spawn": "^7.0.6",
+    "graceful-fs": "^4.2.11",
+    "proper-lockfile": "^4.1.2",
+    "qrcode-terminal": "^0.12.0"
+  },
+  "engines": {
+    "node": ">=20.12.0"
+  },
+  "keywords": [
+    "feishu",
+    "lark",
+    "claude",
+    "claude-code",
+    "codex",
+    "antigravity",
+    "agy",
+    "gemini",
+    "cli",
+    "channel",
+    "bridge"
+  ],
+  "license": "MIT"
+}
